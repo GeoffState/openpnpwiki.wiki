@@ -1,0 +1,51 @@
+[![Search](https://user-images.githubusercontent.com/9963310/182446869-7a6e5ab4-6547-4a5b-9dbe-8a5a4588cf35.png) Search the Wiki](/openpnp/openpnp/search?type=wikis)
+
+OpenPnP
+-------
+
+* [[Quick Start]]
+* [Hardware Build FAQ](https://github.com/GeoffState/openpnpwiki/wiki/Build-FAQ)
+    * [Pick-and-Place Design Comparison](https://github.com/GeoffState/openpnpwiki/wiki/Pick-and-Place-Design-Comparison)
+    * [Mechanical Issues (aka Debugging)](https://github.com/GeoffState/openpnpwiki/wiki/Mechanical-Issues-(aka-Debugging))
+* [[Setup and Calibration]]
+    * [Before You Start](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Before-You-Start)
+    * [Machine Setup](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_Machine-Setup)
+    * [Driver Setup](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Driver-Setup)
+    * [[Machine Axes]]
+    * [Top Camera Setup](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Top-Camera-Setup)
+    * [Steps Per Mm](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Steps-Per-Mm)
+    * [Nozzle Setup](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Nozzle-Setup)
+    * [Actuators](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Actuators)
+    * [Vacuum Setup](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Vacuum-Setup)
+    * [Bottom Camera Setup](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Bottom-Camera-Setup)
+    * [Park Location](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Park-Location)
+    * [Discard Location](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Discard-Location)
+    * [Feeders](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Feeders)
+    * [Bottom Vision](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Bottom-Vision)
+    * [Vacuum Sensing](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Vacuum-Sensing)
+    * [Camera Lighting](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Camera-Lighting)
+    * [[Computer Vision]]
+    * [Issues and Solutions Wizard](https://github.com/GeoffState/openpnpwiki/wiki/Issues-and-Solutions)
+    * [Next Steps](https://github.com/GeoffState/openpnpwiki/wiki/Setup-and-Calibration_-Next-Steps)
+* [[GcodeDriver]]
+    * [Commands](https://github.com/GeoffState/openpnpwiki/wiki/GcodeDriver%3A-Command-Reference)
+    * [Regular Expressions](https://github.com/GeoffState/openpnpwiki/wiki/GcodeDriver#regular-expressions-receiving-responses)
+    * [Axis Config](https://github.com/GeoffState/openpnpwiki/wiki/GcodeDriver%3A-Axis-Mapping)
+    * [Sub-Drivers](https://github.com/GeoffState/openpnpwiki/wiki/GcodeDriver#sub-drivers)
+    * [Examples](https://github.com/GeoffState/openpnpwiki/wiki/GcodeDriver%3A-Example-Configurations)
+* [[User Manual]]
+    * [Installation](https://github.com/GeoffState/openpnpwiki/wiki/User-Manual#installation)
+    * [Coordinate System](https://github.com/GeoffState/openpnpwiki/wiki/User-Manual#coordinate-system)
+    * [The User Interface](https://github.com/GeoffState/openpnpwiki/wiki/User-Manual#the-user-interface)
+    * [Shortcuts & Keys](https://github.com/GeoffState/openpnpwiki/wiki/User-Manual#keyboard-shortcuts)
+    * [Your First Job](https://github.com/GeoffState/openpnpwiki/wiki/User-Manual#your-first-job)
+    * [Getting Help](https://github.com/GeoffState/openpnpwiki/wiki/User-Manual#getting-help)
+* [Video Tutorials](https://github.com/GeoffState/openpnpwiki/wiki/Video-Tutorials)
+* Development Resources
+    * [Developer's Guide](https://github.com/GeoffState/openpnpwiki/wiki/Developers-Guide)
+    * [Your First Pull Request](https://github.com/GeoffState/openpnpwiki/wiki/Your-First-Pull-Request)
+    * [API Documentation](http://openpnp.org/api)
+    * [Language Translations](https://github.com/GeoffState/openpnpwiki/blob/develop/TRANSLATIONS.md)
+* [FAQ](https://github.com/GeoffState/openpnpwiki/wiki/FAQ)
+* [Getting Help](https://github.com/GeoffState/openpnpwiki/wiki/Getting-Help)
+
